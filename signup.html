@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness App Signup</title>
+</head>
+<body>
+  <h2>Fitness App Signup</h2>
+  <form action="/signup" method="POST">
+    Name: <input type="text" name="name"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    Phone: <input type="text" name="phone"><br><br>
+    Age: <input type="number" name="age"><br><br>
+    Gender: 
+    <select name="gender">
+      <option>Male</option>
+      <option>Female</option>
+    </select><br><br>
+    Height (cm): <input type="number" name="height_cm"><br><br>
+    Weight (kg): <input type="number" name="weight_kg"><br><br>
+    Fitness Goal: 
+    <select name="fitness_goal">
+      <option>Weight Loss</option>
+      <option>Weight Gain</option>
+      <option>Muscle Gain</option>
+    </select><br><br>
+    <button type="submit">Sign Up</button>
+  </form>
+</body>
+</html>
